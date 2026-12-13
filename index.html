@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Balliage Hair Boutique | Wellington</title>
+    
+    <!-- Google Fonts: Space Grotesk & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        background: '#f1f5f9',
+                        surface: '#ffffff',
+                        border: '#cbd5e1',
+                        text_primary: '#0f172a',
+                        text_muted: '#64748b',
+                        accent: '#2563eb'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Space Grotesk', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- AOS Animations -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <style>
+        body {
+            background-color: #f1f5f9;
+            color: #0f172a;
+            font-family: 'Inter', sans-serif;
+        }
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Space Grotesk', sans-serif;
+        }
+        .glass-pill {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(203, 213, 225, 0.6);
+        }
+        .editorial-border {
+            border-bottom: 1px solid #cbd5e1;
+        }
+    </style>
+</head>
+<body class="bg-[#f1f5f9] text-[#0f172a] antialiased selection:bg-blue-600 selection:text-white">
+
+    <!-- Navigation Architecture: Floating glassmorphic pill navbar centered at top -->
+    <header class="fixed top-4 left-0 right-0 z-50 flex justify-center px-4">
+        <nav class="glass-pill rounded-full px-6 py-3 shadow-sm flex items-center justify-between gap-8 max-w-5xl w-full">
+            <a href="#" class="font-heading font-bold text-lg tracking-tight text-[#0f172a] flex items-center gap-2">
+                <span class="w-3 h-3 rounded-full bg-blue-600 inline-block"></span>
+                <span data-field="business_name">Balliage Hair Boutique</span>
+            </a>
+            <div class="hidden md:flex items-center gap-6 text-sm font-medium text-[#64748b]">
+                <a href="#services" class="hover:text-[#2563eb] transition-colors">Services</a>
+                <a href="#about" class="hover:text-[#2563eb] transition-colors">About</a>
+                <a href="#estimator" class="hover:text-[#2563eb] transition-colors">Estimator</a>
+                <a href="#portfolio" class="hover:text-[#2563eb] transition-colors">Portfolio</a>
+                <a href="#insights" class="hover:text-[#2563eb] transition-colors">Journal</a>
+                <a href="#booking" class="hover:text-[#2563eb] transition-colors">Booking</a>
+            </div>
+            <a href="#booking" class="bg-[#2563eb] text-white px-5 py-2 rounded-full text-xs font-semibold tracking-wide uppercase hover:bg-blue-700 transition-all shadow-sm hover:scale-105 transform duration-200">
+                Book Visit
+            </a>
+        </nav>
+    </header>
+
+    <!-- Hero Geometry: Editorial magazine hero -->
+    <section class="pt-32 pb-16 px-4 md:px-8 max-w-7xl mx-auto overflow-hidden">
+        <div class="text-center max-w-4xl mx-auto mb-12" data-aos="fade-up">
+            <span class="inline-block px-3 py-1 rounded-full bg-blue-100 text-blue-700 text-xs font-semibold tracking-widest uppercase mb-4" data-field="tagline">
+                Elevating Wellington hair with premium Keune styling.
+            </span>
+            <h1 class="font-heading text-4xl sm:text-6xl lg:text-7xl font-bold tracking-tight text-[#0f172a] leading-none mb-6" data-field="hero_headline">
+                Discover Your Signature Look at Balliage Hair Boutique
+            </h1>
+            <p class="text-lg text-[#64748b] max-w-2xl mx-auto leading-relaxed font-light" data-field="hero_subtext">
+                Experience bespoke hair styling and stunning caramel highlights in the heart of Wellington. We exclusively use world-class Keune Haircosmetics to ensure vibrant, healthy locks.
+            </p>
+        </div>
+
+        <!-- Wide panoramic photo strip + floating quick-action card below -->
+        <div class="relative rounded-2xl overflow-hidden shadow-2xl mb-8 group" data-aos="fade-up" data-aos-delay="100">
+            <img id="hero-img" src="https://pixabay.com/get/g613a5a61e6dccaee3f7b9f6db7d05771ce1772042dbb2a77906e3053ee14c47b15186e8973138ab73e22da798db602a32512782594d6e5cb1e912e0080ff5fbc_1280.jpg" alt="Hero Salon Interior" class="w-full h-[450px] object-cover group-hover:scale-105 transition-transform duration-700">
+            <div class="absolute inset-0 bg-gradient-to-t from-[#0f172a]/60 via-transparent to-transparent flex items-end p-8">
+                <div class="text-white max-w-xl">
+                    <p class="text-xs uppercase tracking-widest text-blue-300 font-semibold mb-1">Wellington Studio</p>
+                    <p class="font-heading text-2xl font-medium">Where modern luxury meets expert craftsmanship.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Floating Quick-Action Card -->
+        <div class="max-w-3xl mx-auto -mt-16 relative z-20 bg-surface border border-border rounded-2xl p-6 shadow-xl flex flex-col sm:flex-row items-center justify-between gap-6" data-aos="fade-up" data-aos-delay="200">
+            <div class="flex items-center gap-4">
+                <div class="w-12 h-12 rounded-full bg-blue-50 text-accent flex items-center justify-center shrink-0">
+                    <i class="fa-solid fa-scissors text-xl"></i>
+                </div>
+                <div>
+                    <h3 class="font-heading font-bold text-lg text-[#0f172a]">Ready for your transformation?</h3>
+                    <p class="text-sm text-[#64748b]">Book your consultation with our master colorists today.</p>
+                </div>
+            </div>
+            <a href="#booking" class="bg-[#0f172a] text-white px-6 py-3 rounded-xl text-sm font-semibold tracking-wide hover:bg-[#2563eb] transition-colors shrink-0 shadow-sm">
+                Reserve Appointment &rarr;
+            </a>
+        </div>
+    </section>
+
+    <!-- Services & Pricing Showcase -->
+    <section id="services" class="py-20 px-4 md:px-8 max-w-7xl mx-auto">
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6" data-aos="fade-up">
+            <div>
+                <span class="text-xs uppercase tracking-widest text-accent font-semibold mb-2 block">Curated Menu</span>
+                <h2 class="font-heading text-3xl sm:text-4xl font-bold text-[#0f172a]">Services & Pricing</h2>
+            </div>
+            <div id="service-filters" class="flex flex-wrap gap-2">
+                <button onclick="filterServices('All')" class="px-4 py-2 rounded-full text-xs font-semibold bg-[#0f172a] text-white transition-all">All</button>
+                <button onclick="filterServices('Color')" class="px-4 py-2 rounded-full text-xs font-semibold bg-surface border border-border text-[#64748b] hover:border-accent transition-all">Color</button>
+                <button onclick="filterServices('Core')" class="px-4 py-2 rounded-full text-xs font-semibold bg-surface border border-border text-[#64748b] hover:border-accent transition-all">Core</button>
+                <button onclick="filterServices('Treatment')" class="px-4 py-2 rounded-full text-xs font-semibold bg-surface border border-border text-[#64748b] hover:border-accent transition-all">Treatment</button>
+                <button onclick="filterServices('Consultation')" class="px-4 py-2 rounded-full text-xs font-semibold bg-surface border border-border text-[#64748b] hover:border-accent transition-all">Consultation</button>
+            </div>
+        </div>
+
+        <!-- Borderless editorial rows -->
+        <div id="services-grid" class="divide-y divide-border border-t border-b border-border">
+            <!-- Dynamically populated via app.js using tpl-service -->
+        </div>
+    </section>
+
+    <!-- Client Testimonials -->
+    <section class="py-20 bg-surface border-y border-border px-4 md:px-8">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-16" data-aos="fade-up">
+                <span class="text-xs uppercase tracking-widest text-accent font-semibold mb-2 block">Testimonials</span>
+                <h2 class="font-heading text-3xl sm:text-4xl font-bold text-[#0f172a]">Loved by Wellington</h2>
+            </div>
+            <div id="testimonials-grid" class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Dynamically populated via app.js using tpl-testimonial -->
+            </div>
+        </div>
+    </section>
+
+    <!-- About Story & Stats -->
+    <section id="about" class="py-20 px-4 md:px-8 max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <div data-aos="fade-right">
+                <span class="text-xs uppercase tracking-widest text-accent font-semibold mb-2 block">Our Heritage</span>
+                <h2 class="font-heading text-3xl sm:text-4xl font-bold text-[#0f172a] mb-6" data-field="about_headline">
+                    Why Wellington Clients Choose Balliage Hair Boutique
+                </h2>
+                <p class="text-[#64748b] leading-relaxed mb-8 font-light" data-field="about_text">
+                    Founded on a passion for transformative hair artistry, Balliage Hair Boutique has become Wellington's premier destination for exquisite color and precision styling. Our expert stylists combine years of dedicated craftsmanship with the nourishing power of Keune Haircosmetics. We pride ourselves on creating a luxurious, welcoming atmosphere where every client leaves feeling radiant and confident.
+                </p>
+                <div id="stats-row" class="grid grid-cols-3 gap-6 pt-6 border-t border-border">
+                    <!-- Dynamically populated stats -->
+                </div>
+            </div>
+            <div class="grid grid-cols-2 gap-4" data-aos="fade-left">
+                <div class="space-y-4">
+                    <img id="about-img" src="https://pixabay.com/get/g17e2e5112646e78feaa40ec7fb56599da8617158149341dc7cb253b9b0194156f0aa8416fa456f5fbecea5d322a22ea2b7e85bf0820e603055930b1620445575_1280.jpg" alt="About Salon" class="w-full h-80 object-cover rounded-2xl shadow-lg">
+                    <div class="bg-blue-50 border border-blue-200 p-6 rounded-2xl text-center">
+                        <i class="fa-solid fa-award text-accent text-2xl mb-2"></i>
+                        <p class="font-heading font-bold text-[#0f172a]">Keune Exclusive</p>
+                        <p class="text-xs text-[#64748b] mt-1">European formulation standards</p>
+                    </div>
+                </div>
+                <div class="pt-8 space-y-4">
+                    <div class="rounded-2xl overflow-hidden shadow-lg">
+                        <video controls muted loop playsinline class="w-full h-64 object-cover">
+                            <source src="https://cdn.pixabay.com/video/2019/12/07/29916-378294445_medium.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="bg-surface border border-border p-6 rounded-2xl text-center shadow-sm">
+                        <p class="font-heading font-bold text-2xl text-[#0f172a]">100%</p>
+                        <p class="text-xs text-[#64748b] uppercase tracking-wider mt-1">Dedication to Hair Health</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Quote Estimator -->
+    <section id="estimator" class="py-20 bg-surface border-y border-border px-4 md:px-8">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center mb-12" data-aos="fade-up">
+                <span class="text-xs uppercase tracking-widest text-accent font-semibold mb-2 block">Custom Pricing</span>
+                <h2 class="font-heading text-3xl sm:text-4xl font-bold text-[#0f172a]" data-field="estimator_title">Hair Transformation Cost Calculator</h2>
+            </div>
+            
+            <div class="border border-border rounded-2xl p-8 shadow-sm bg-[#f1f5f9]" data-aos="fade-up" data-aos-delay="100">
+                <div class="mb-8">
+                    <div class="flex justify-between items-center mb-2">
+                        <label class="font-heading font-semibold text-sm text-[#0f172a]" data-field="estimator_unit_label">Hair Length & Thickness Factor (1–10)</label>
+                        <span id="est-scope-val" class="font-heading font-bold text-lg text-accent bg-surface px-3 py-1 rounded-lg border border-border">5</span>
+                    </div>
+                    <input type="range" id="est-scope" min="1" max="10" value="5" class="w-full accent-blue-600 cursor-pointer">
+                </div>
+
+                <div class="mb-8">
+                    <h3 class="font-heading font-semibold text-sm text-[#0f172a] mb-4">Optional Enhancements</h3>
+                    <div id="est-addons" class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                        <!-- Dynamically populated addons -->
+                    </div>
+                </div>
+
+                <div class="flex flex-col sm:flex-row items-center justify-between pt-6 border-t border-border gap-4">
+                    <div>
+                        <p class="text-xs text-[#64748b] uppercase tracking-wider">Estimated Investment</p>
+                        <p id="est-total" class="font-heading text-3xl font-bold text-[#0f172a]">$245</p>
+                    </div>
+                    <button id="lock-est-btn" class="w-full sm:w-auto bg-[#2563eb] text-white px-8 py-3 rounded-xl text-sm font-semibold tracking-wide hover:bg-blue-700 transition-all shadow-sm">
+                        Lock In Estimate & Book &rarr;
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Insights / Blog & Careers -->
+    <section id="insights" class="py-20 px-4 md:px-8 max-w-7xl mx-auto">
+        <div class="text-center max-w-2xl mx-auto mb-16" data-aos="fade-up">
+            <span class="text-xs uppercase tracking-widest text-accent font-semibold mb-2 block">Journal</span>
+            <h2 class="font-heading text-3xl sm:text-4xl font-bold text-[#0f172a]">Styling Insights & Careers</h2>
+        </div>
+
+        <div id="blog-grid" class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-20">
+            <!-- Dynamically populated via app.js using tpl-blog -->
+        </div>
+
+        <div class="border-t border-border pt-16">
+            <div class="max-w-3xl mx-auto text-center mb-12" data-aos="fade-up">
+                <span class="text-xs uppercase tracking-widest text-accent font-semibold mb-2 block">Join Our Team</span>
+                <h3 class="font-heading text-2xl sm:text-3xl font-bold text-[#0f172a]">Current Opportunities at Balliage</h3>
+            </div>
+            <div id="careers-list" class="max-w-3xl mx-auto space-y-4">
+                <!-- Dynamically populated via app.js using tpl-career -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio / Project Gallery -->
+    <section id="portfolio" class="py-20 bg-surface border-y border-border px-4 md:px-8">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-16" data-aos="fade-up">
+                <span class="text-xs uppercase tracking-widest text-accent font-semibold mb-2 block">Lookbook</span>
+                <h2 class="font-heading text-3xl sm:text-4xl font-bold text-[#0f172a]">Recent Transformations</h2>
+            </div>
+            <!-- Tall editorial 3:4 portrait frames -->
+            <div id="portfolio-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Dynamically populated via app.js using tpl-portfolio -->
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ & Service Area Map + Booking Form -->
+    <section id="booking" class="py-20 px-4 md:px-8 max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 mb-20">
+            <div>
+                <span class="text-xs uppercase tracking-widest text-accent font-semibold mb-2 block">Got Questions?</span>
+                <h2 class="font-heading text-3xl font-bold text-[#0f172a] mb-8">Frequently Asked Questions</h2>
+                <div id="faq-list" class="space-y-4">
+                    <!-- Dynamically populated via app.js using tpl-faq -->
+                </div>
+            </div>
+
+            <div class="bg-surface border border-border rounded-2xl p-8 shadow-sm">
+                <span class="text-xs uppercase tracking-widest text-accent font-semibold mb-2 block">Reserve Your Chair</span>
+                <h3 class="font-heading text-2xl font-bold text-[#0f172a] mb-6">Book Your Appointment</h3>
+                
+                <form id="lead-form" class="space-y-4">
+                    <div>
+                        <label class="block text-xs uppercase tracking-wider text-[#64748b] font-semibold mb-1">Full Name</label>
+                        <input type="text" id="lead-name" required class="w-full bg-[#f1f5f9] border border-border rounded-xl px-4 py-3 text-sm text-[#0f172a] focus:outline-none focus:border-accent">
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-xs uppercase tracking-wider text-[#64748b] font-semibold mb-1">Phone Number</label>
+                            <input type="tel" id="lead-phone" required class="w-full bg-[#f1f5f9] border border-border rounded-xl px-4 py-3 text-sm text-[#0f172a] focus:outline-none focus:border-accent">
+                        </div>
+                        <div>
+                            <label class="block text-xs uppercase tracking-wider text-[#64748b] font-semibold mb-1">Email Address</label>
+                            <input type="email" id="lead-email" required class="w-full bg-[#f1f5f9] border border-border rounded-xl px-4 py-3 text-sm text-[#0f172a] focus:outline-none focus:border-accent">
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-xs uppercase tracking-wider text-[#64748b] font-semibold mb-1">Selected Service</label>
+                        <select id="lead-service" class="w-full bg-[#f1f5f9] border border-border rounded-xl px-4 py-3 text-sm text-[#0f172a] focus:outline-none focus:border-accent">
+                            <option>Signature Caramel Highlights</option>
+                            <option>Bespoke Cut & Styling</option>
+                            <option>Keune Luxury Restoration</option>
+                            <option>Bridal & Special Occasion Hair</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-xs uppercase tracking-wider text-[#64748b] font-semibold mb-1">Hair Notes & Preferred Timing</label>
+                        <textarea id="lead-details" rows="3" class="w-full bg-[#f1f5f9] border border-border rounded-xl px-4 py-3 text-sm text-[#0f172a] focus:outline-none focus:border-accent"></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-[#2563eb] text-white py-3.5 rounded-xl font-semibold text-sm hover:bg-blue-700 transition-colors shadow-sm">
+                        Submit Booking Request
+                    </button>
+                    <p id="lead-success" class="hidden text-center text-sm font-medium text-emerald-600 mt-2">Thank you! We have received your request and will contact you shortly.</p>
+                </form>
+            </div>
+        </div>
+
+        <!-- Google Map Iframe -->
+        <div class="rounded-2xl overflow-hidden border border-border shadow-sm h-[400k] w-full">
+            <iframe src="https://maps.google.com/maps?q=Wellington,+New+Zealand&output=embed" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-surface border-t border-border py-16 px-4 md:px-8">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+            <div class="space-y-4">
+                <a href="#" class="font-heading font-bold text-lg tracking-tight text-[#0f172a] flex items-center gap-2">
+                    <span class="w-3 h-3 rounded-full bg-blue-600 inline-block"></span>
+                    <span data-field="business_name">Balliage Hair Boutique</span>
+                </a>
+                <p class="text-sm text-[#64748b] font-light" data-field="tagline">Elevating Wellington hair with premium Keune styling.</p>
+            </div>
+            <div>
+                <h4 class="font-heading font-semibold text-sm text-[#0f172a] uppercase tracking-wider mb-4">Contact Info</h4>
+                <p class="text-sm text-[#64748b] mb-2"><i class="fa-solid fa-phone mr-2 text-accent"></i> <span data-field="phone">+1 (555) 010-2400</span></p>
+                <p class="text-sm text-[#64748b] mb-2"><i class="fa-solid fa-envelope mr-2 text-accent"></i> balliage.nz@gmail.com</p>
+                <p class="text-sm text-[#64748b]"><i class="fa-solid fa-location-dot mr-2 text-accent"></i> <span data-field="address">Wellington, New Zealand</span></p>
+            </div>
+            <div>
+                <h4 class="font-heading font-semibold text-sm text-[#0f172a] uppercase tracking-wider mb-4">Quick Links</h4>
+                <ul class="space-y-2 text-sm text-[#64748b]">
+                    <li><a href="#services" class="hover:text-accent transition-colors">Services & Pricing</a></li>
+                    <li><a href="#about" class="hover:text-accent transition-colors">About Story</a></li>
+                    <li><a href="#estimator" class="hover:text-accent transition-colors">Cost Estimator</a></li>
+                    <li><a href="#portfolio" class="hover:text-accent transition-colors">Lookbook</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-heading font-semibold text-sm text-[#0f172a] uppercase tracking-wider mb-4">Connect</h4>
+                <div class="flex space-x-4 mb-6">
+                    <a href="#" class="w-10 h-10 rounded-full bg-[#f1f5f9] border border-border flex items-center justify-center text-[#64748b] hover:text-accent hover:border-accent transition-colors"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-[#f1f5f9] border border-border flex items-center justify-center text-[#64748b] hover:text-accent hover:border-accent transition-colors"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-[#f1f5f9] border border-border flex items-center justify-center text-[#64748b] hover:text-accent hover:border-accent transition-colors"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-[#f1f5f9] border border-border flex items-center justify-center text-[#64748b] hover:text-accent hover:border-accent transition-colors"><i class="fa-brands fa-x-twitter"></i></a>
+                </div>
+                <a href="admin.html" class="inline-block text-xs font-semibold uppercase tracking-wider text-[#64748b] hover:text-accent transition-colors">Owner Admin Panel &rarr;</a>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto pt-8 border-t border-border flex flex-col sm:flex-row items-center justify-between text-xs text-[#64748b]">
+            <p>&copy; 2026 Balliage Hair Boutique. All rights reserved.</p>
+            <p>Designed with Nordic Cobalt Editorial framework.</p>
+        </div>
+    </footer>
+
+    <!-- Modal Overlay -->
+    <div id="modal-overlay" class="fixed inset-0 bg-[#0f172a]/60 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4">
+        <div class="bg-surface border border-border rounded-2xl max-w-2xl w-full p-8 relative shadow-2xl max-h-[90vh] overflow-y-auto">
+            <button id="modal-close" class="absolute top-6 right-6 w-10 h-10 rounded-full bg-[#f1f5f9] border border-border flex items-center justify-center text-[#0f172a] hover:bg-border transition-colors">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <div id="modal-body">
+                <!-- Dynamic modal content -->
+            </div>
+        </div>
+    </div>
+
+    <!-- CUSTOM PER-SITE CARD TEMPLATES -->
+    <template id="tpl-service">
+        <div class="py-6 flex flex-col md:flex-row md:items-center justify-between gap-6 group hover:bg-surface/60 transition-colors px-4 rounded-xl">
+            <div class="flex items-start gap-6">
+                <span class="font-heading font-bold text-2xl text-accent w-12 shrink-0" data-tpl="index">01</span>
+                <div>
+                    <span class="text-xs uppercase tracking-widest text-[#64748b] font-semibold mb-1 block" data-tpl="category">Color</span>
+                    <h3 class="font-heading font-bold text-xl text-[#0f172a] mb-2" data-tpl="title">Service Title</h3>
+                    <p class="text-sm text-[#64748b] max-w-xl font-light" data-tpl="description">Service description goes here.</p>
+                </div>
+            </div>
+            <div class="flex items-center justify-between md:justify-end gap-6 shrink-0">
+                <span class="font-heading font-bold text-xl text-[#0f172a]" data-tpl="price">$220</span>
+                <a href="#booking" data-book-service class="bg-[#f1f5f9] border border-border px-5 py-2.5 rounded-xl text-xs font-semibold text-[#0f172a] hover:bg-[#2563eb] hover:text-white hover:border-[#2563eb] transition-all">Select &rarr;</a>
+            </div>
+        </div>
+    </template>
+
+    <template id="tpl-portfolio">
+        <div class="group cursor-pointer" data-portfolio-idx="">
+            <div class="relative rounded-2xl overflow-hidden aspect-[3/4] mb-4 border border-border shadow-sm">
+                <img data-tpl="image" src="" alt="Portfolio Item" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                <div class="absolute inset-0 bg-[#0f172a]/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                    <span class="bg-surface text-[#0f172a] px-4 py-2 rounded-full text-xs font-semibold tracking-wide shadow-lg">View Full &rarr;</span>
+                </div>
+            </div>
+            <span class="text-xs uppercase tracking-widest text-accent font-semibold mb-1 block" data-tpl="category">Highlights</span>
+            <h4 class="font-heading font-bold text-lg text-[#0f172a]" data-tpl="title">Title</h4>
+        </div>
+    </template>
+
+    <template id="tpl-testimonial">
+        <div class="bg-[#f1f5f9] border border-border rounded-2xl p-8 flex flex-col justify-between shadow-sm">
+            <div>
+                <div class="flex text-amber-500 gap-1 mb-4 text-sm">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <p class="text-sm text-[#0f172a] font-light leading-relaxed mb-6 italic" data-tpl="quote">"Quote text"</p>
+            </div>
+            <div class="pt-4 border-t border-border">
+                <h5 class="font-heading font-bold text-sm text-[#0f172a]" data-tpl="author">Author</h5>
+                <p class="text-xs text-[#64748b]" data-tpl="role">Role</p>
+            </div>
+        </div>
+    </template>
+
+    <template id="tpl-blog">
+        <div class="bg-surface border border-border rounded-2xl overflow-hidden shadow-sm flex flex-col">
+            <div class="h-48 overflow-hidden">
+                <img data-tpl="image" src="" alt="Blog Image" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+            </div>
+            <div class="p-6 flex flex-col flex-grow justify-between">
+                <div>
+                    <div class="flex items-center gap-4 text-xs text-[#64748b] mb-2">
+                        <span data-tpl="date">Dec 2026</span>
+                        <span>&bull;</span>
+                        <span data-tpl="read_time">4 min read</span>
+                    </div>
+                    <h4 class="font-heading font-bold text-lg text-[#0f172a] mb-2" data-tpl="title">Title</h4>
+                    <p class="text-sm text-[#64748b] font-light line-clamp-3 mb-6" data-tpl="summary">Summary</p>
+                </div>
+                <button data-blog-idx class="text-xs font-semibold text-accent hover:text-blue-700 flex items-center gap-1 self-start">Read Article &rarr;</button>
+            </div>
+        </div>
+    </template>
+
+    <template id="tpl-career">
+        <div class="bg-surface border border-border rounded-2xl p-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6 shadow-sm">
+            <div>
+                <div class="flex items-center gap-3 mb-1">
+                    <h4 class="font-heading font-bold text-lg text-[#0f172a]" data-tpl="role">Role</h4>
+                    <span class="px-2.5 py-0.5 rounded-full bg-blue-50 text-accent text-xs font-semibold" data-tpl="type">Full-Time</span>
+                </div>
+                <p class="text-xs text-[#64748b] mb-2"><span data-tpl="location">Wellington</span> &bull; <span data-tpl="pay">Competitive</span></p>
+                <p class="text-sm text-[#64748b] font-light" data-tpl="summary">Summary</p>
+            </div>
+            <button data-apply-idx class="bg-[#0f172a] text-white px-5 py-2.5 rounded-xl text-xs font-semibold tracking-wide hover:bg-accent transition-colors shrink-0">Apply Now</button>
+        </div>
+    </template>
+
+    <template id="tpl-faq">
+        <details class="bg-surface border border-border rounded-2xl p-6 shadow-sm group">
+            <summary class="font-heading font-bold text-base text-[#0f172a] cursor-pointer list-none flex justify-between items-center">
+                <span data-tpl="q">Question</span>
+                <i class="fa-solid fa-chevron-down text-xs text-[#64748b] group-open:rotate-180 transition-transform"></i>
+            </summary>
+            <p class="text-sm text-[#64748b] font-light mt-4 pt-4 border-t border-border leading-relaxed" data-tpl="a">Answer</p>
+        </details>
+    </template>
+
+    <!-- CRITICAL JS HOOKS CONFIG -->
+    <script id="default-config" type="application/json">{"tagline": "Elevating Wellington hair with premium Keune styling.", "hero_headline": "Discover Your Signature Look at Balliage Hair Boutique", "hero_subtext": "Experience bespoke hair styling and stunning caramel highlights in the heart of Wellington. We exclusively use world-class Keune Haircosmetics to ensure vibrant, healthy locks.", "about_headline": "Why Wellington Clients Choose Balliage Hair Boutique", "about_text": "Founded on a passion for transformative hair artistry, Balliage Hair Boutique has become Wellington's premier destination for exquisite color and precision styling. Our expert stylists combine years of dedicated craftsmanship with the nourishing power of Keune Haircosmetics. We pride ourselves on creating a luxurious, welcoming atmosphere where every client leaves feeling radiant and confident.", "stats": [{"value": "10+", "label": "Years Experience"}, {"value": "500+", "label": "Happy Clients"}, {"value": "4.9\u2605", "label": "Verified Rating"}], "estimator_title": "Hair Transformation Cost Calculator", "estimator_base_price": 120, "estimator_unit_label": "Hair Length & Thickness Factor (1\u201310)", "estimator_addons": [{"label": "Keune Bond Fusion Treatment", "price": 65}, {"label": "Gloss Toner & Glaze", "price": 50}, {"label": "Take-Home Keune Care Kit", "price": 95}], "services": [{"title": "Signature Caramel Highlights", "category": "Color", "price": "$220", "description": "Custom-blended caramel highlights designed to add rich dimension and warmth to your hair. Finished with a nourishing Keune gloss treatment for ultimate shine."}, {"title": "Bespoke Cut & Styling", "category": "Core", "price": "$120", "description": "A personalized haircut consultation followed by precision cutting and a professional blow-dry. Tailored specifically to your face shape and lifestyle."}, {"title": "Keune Luxury Restoration", "category": "Treatment", "price": "$150", "description": "Deep conditioning therapy utilizing premium Keune formulas to repair damaged bonds and restore moisture. Leaves hair exceptionally soft, silky, and manageable."}, {"title": "Bridal & Special Occasion Hair", "category": "Consultation", "price": "Free Quote", "description": "Stunning upstyles and glamorous waves created for your wedding, gala, or special event. Includes a comprehensive pre-event trial consultation."}], "portfolio": [{"title": "Caramel Dimension", "category": "Highlights", "image": "https://pixabay.com/get/g65aa4de359f4a7d029a0378e41d578f02d1c631febaf552bd8f7614a4a26c5357dc4bca7493235f381b3fbb6ac86c5fc211342e09e56daf62e6f967d740afe53_1280.jpg"}, {"title": "Modern Textured Lob", "category": "Cut & Style", "image": "https://pixabay.com/get/gc8cdedcf26c608778474de02b9425bf9300dde8e8efcfee019410a257ac4bc5a9aa7ce3ac3b897a382770ae556d1b5343564e07e8cc9baed64fcc7405e496203_1280.jpg"}, {"title": "Keune Gloss Finish", "category": "Treatment", "image": "https://pixabay.com/get/ga3b4611999f4bbb60e8c33c37ee36c3e9daedb32304edcffbfa6f552303c88724f16c60ecfd41f27c942cf573f2d98107564f388951d5f5aa6ef46f9877e08b0_1280.jpg"}, {"title": "Bridal Elegance", "category": "Special Occasion", "image": "https://pixabay.com/get/gf2d6e8c6ab921d118cc044b0fc2c67cab8e6833894513f6fb2fc9c9fa87bf093402506d21f41f361f8813659e6cf7e3ee6eb4da967f85391016574423fa4eeb0_1280.jpg"}], "blogs": [{"title": "Maintaining Your Caramel Highlights All Year Round", "date": "Dec 2026", "read_time": "4 min read", "image": "https://pixabay.com/get/g65aa4de359f4a7d029a0378e41d578f02d1c631febaf552bd8f7614a4a26c5357dc4bca7493235f381b3fbb6ac86c5fc211342e09e56daf62e6f967d740afe53_1280.jpg", "summary": "Discover the expert secrets to keeping your warm blonde and caramel tones vibrant between salon visits.", "body": "Caramel highlights are one of the most requested looks at Balliage Hair Boutique, offering a sun-kissed warmth that complements many skin tones. However, maintaining that rich, multi-dimensional luster requires the right at-home care routine. By incorporating sulfate-free cleansers and weekly hydration masks into your regimen, you can significantly extend the lifespan of your color.\n\nProtecting your hair from thermal styling tools is another crucial step in preventing premature brassiness or fading. Always apply a professional-grade heat protectant before reaching for your blow-dryer or curling wand. Additionally, scheduling a gloss refresh appointment every six to eight weeks will keep your highlights looking freshly salon-crafted.\n\nUltimately, investing in quality hair care products makes all the difference in preserving your color investment. Our stylists swear by the Keune Care line for nourishing damaged cuticles and sealing in pigment. Visit our Wellington studio for a personalized product prescription tailored to your unique hair type."}, {"title": "Why We Trust Keune Haircosmetics Exclusively", "date": "Nov 2026", "read_time": "5 min read", "image": "https://pixabay.com/get/gc8cdedcf26c608778474de02b9425bf9300dde8e8efcfee019410a257ac4bc5a9aa7ce3ac3b897a382770ae556d1b5343564e07e8cc9baed64fcc7405e496203_1280.jpg", "summary": "Learn how European innovation and premium ingredients elevate every single salon treatment we offer.", "body": "At Balliage Hair Boutique, we believe that exceptional hair results start with exceptional ingredients. That is why we exclusively partner with Keune Haircosmetics, a brand renowned for its commitment to scalp health, vibrant color payoff, and sustainable manufacturing practices. Their advanced formulas allow us to achieve stunning transformations without compromising the structural integrity of your hair.\n\nEuropean formulation standards ensure that every colour tube and conditioning mask meets rigorous safety and performance criteria. Whether we are lifting dark locks for dramatic highlights or depositing rich caramel tones, Keune products deliver predictable, luminous outcomes. Our clients consistently notice the difference in softness and manageability after just one wash.\n\nExperience the luxury of professional European haircare during your next visit to our Wellington studio. Our trained specialists will guide you through the various Keune collections designed to address your specific hair goals. Elevate your daily routine with products crafted by hair professionals, for hair professionals.\n\n"}, {"title": "Preparing For Your Big Hair Transformation", "date": "Oct 2026", "read_time": "3 min read", "image": "https://pixabay.com/get/ga3b4611999f4bbb60e8c33c37ee36c3e9daedb32304edcffbfa6f552303c88724f16c60ecfd41f27c942cf573f2d98107564f388951d5f5aa6ef46f9877e08b0_1280.jpg", "summary": "Follow these essential pre-salon steps to ensure your colorist achieves your exact dream aesthetic.", "body": "Embarking on a major hair transformation is an exciting milestone, but a little preparation goes a long way. Before sitting in the stylist's chair, we always recommend gathering reference photos that showcase your preferred tones, cuts, and textures. This helps bridge the communication gap and ensures you and your stylist are completely aligned.\n\nIt is also beneficial to avoid washing your hair the morning of a coloring session, as natural scalp oils provide a protective barrier against potential sensitivity. If you have previous box dye or heavy chemical treatments in your hair history, be completely upfront during your consultation. Honesty about your hair's past allows us to formulate a safe, effective path forward.\n\nFinally, clear your schedule and settle in for a relaxing self-care experience at our Wellington boutique. Transforming your look should feel like a luxurious escape from the everyday hustle. Let our talented team pamper you while we bring your dream hair to life.\n\n"}], "careers": [{"role": "Senior Hair Stylist", "type": "Full-Time", "location": "Wellington", "pay": "Competitive + Commission", "summary": "Bring your advanced cutting and coloring expertise to our fast-growing Wellington boutique."}, {"role": "Salon Assistant & Apprentice", "type": "Part-Time", "location": "Wellington", "pay": "Hourly Rate", "summary": "Learn high-end salon operations and master Keune color techniques alongside seasoned professionals."}], "testimonials": [{"author": "Sophia T.", "role": "Local Resident", "quote": "Balliage Hair Boutique gave me the most stunning caramel highlights I've ever had. The team is incredibly knowledgeable and made me feel so pampered throughout the process."}, {"author": "Liam W.", "role": "Wellington Professional", "quote": "Finding a stylist who truly understands men's precision cuts and styling is rare. The atmosphere here is top-notch, and the Keune products smell and feel amazing."}, {"author": "Amelia B.", "role": "Regular Client", "quote": "I won't trust my hair to anyone else in Wellington. Every visit leaves my hair looking glossy, healthy, and perfectly styled."}], "faqs": [{"q": "Do you provide upfront consultations for new clients?", "a": "Yes, we always begin with a thorough consultation to discuss your hair history, goals, and transparent pricing before starting any service."}, {"q": "What products do you use in the salon?", "a": "We exclusively use Keune Haircosmetics for all our coloring, treatment, and styling services to ensure premium quality and hair health."}, {"q": "How far in advance should I book my appointment?", "a": "Due to high demand in Wellington, we recommend booking your appointment 2 to 3 weeks in advance to secure your preferred time slot."}], "business_name": "Balliage Hair Boutique", "category": "Salon", "phone": "+1 (555) 010-2400", "email": "balliage.nz@gmail.com", "address": "Wellington, New Zealand", "hero_image": "https://pixabay.com/get/g613a5a61e6dccaee3f7b9f6db7d05771ce1772042dbb2a77906e3053ee14c47b15186e8973138ab73e22da798db602a32512782594d6e5cb1e912e0080ff5fbc_1280.jpg", "about_image": "https://pixabay.com/get/g17e2e5112646e78feaa40ec7fb56599da8617158149341dc7cb253b9b0194156f0aa8416fa456f5fbecea5d322a22ea2b7e85bf0820e603055930b1620445575_1280.jpg", "promo_video": "https://cdn.pixabay.com/video/2019/12/07/29916-378294445_medium.mp4"}</script>
+
+    <!-- App Logic Script -->
+    <script src="app.js"></script>
+    <script>
+        // Initialize AOS animations
+        document.addEventListener('DOMContentLoaded', () => {
+            AOS.init({
+                duration: 800,
+                once: true,
+                offset: 50
+            });
+        });
+    </script>
+</body>
+</html>
